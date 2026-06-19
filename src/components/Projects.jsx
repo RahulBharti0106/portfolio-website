@@ -67,9 +67,8 @@ function Projects() {
 
         {/* Header */}
         <div className="prj-header">
-          <span className="prj-eyebrow">Curated Engineering</span>
           <div className="prj-title-row">
-            <h2 className="prj-title">Featured Projects</h2>
+            <h2 className="prj-title">Projects</h2>
             <div className="prj-title-line" />
           </div>
         </div>
